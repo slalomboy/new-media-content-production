@@ -1,42 +1,32 @@
-# New Media Content Production Router
+# New Media Content Production: No Longer Published as a Skill
 
-For individuals and teams that need a reusable Agent Skill workflow. This package addresses a concrete workflow problem and returns an auditable next step instead of claiming external completion.
+[中文](README.md) | [English](README_EN.md)
 
-**Current status:** `v0.1.0-alpha.1` is the first fixed source version. No GitHub Release is provided. **Next step:** install the fixed Tag, run one minimal invocation, and keep every external action behind human approval. [中文主入口](README.md).
+This repository no longer ships an installable or invocable Skill. Under the independent-user-value review, the former public package was primarily an internal content-stage router. Without specialist writing, video, review, and approval systems, it could not deliver a concrete content result on its own.
 
-## Problem and result
+## Why publication stopped
 
-- 识别任务起点
-- 路由到选题、写作、视频或复盘阶段
-- 输出阶段状态与下一人工确认点
+The former Skill had no independent content-output contract and no real replay showing that a new user could complete topic selection, a finished draft, video production, or content review from this repository alone. Keeping installation and invocation instructions would misrepresent an internal controller as a standalone product, so the current version removes the Skill body.
 
-## Installation
+## Current status
 
-Install the fixed Tag: `git clone --branch v0.1.0-alpha.1 --depth 1 https://github.com/slalomboy/new-media-content-production.git`. Install the repository root as a Skill.
+- Current fixed Tag: [`v0.2.0-alpha.1`](https://github.com/slalomboy/new-media-content-production/tree/v0.2.0-alpha.1).
+- Status: `DEPRECATED_PUBLIC_SKILL_BODY_REMOVED`.
+- Current `main` contains no `SKILL.md` and provides no installation or invocation path.
+- The repository, public visibility, license, and historical Tags remain unchanged. No GitHub Release was created.
 
-## First use
+## Historical recovery
 
-Invoke it with the example in [Quickstart](docs/en/quickstart.md).
-
-## Workflow
-
-The Skill confirms the input and authorization boundary, selects the minimum capability, produces a local reviewable result, and stops before any external action.
-
-## Verified scope
-
-The repository structure, fixed version, required paths, temporary-directory installation, bilingual facts, license, and sensitive-data boundary are covered by deterministic checks.
+The original public-light package remains available at [`v0.1.0-alpha.1`](https://github.com/slalomboy/new-media-content-production/tree/v0.1.0-alpha.1) for audit, comparison, and recovery only. It is no longer a recommended installation source.
 
 ## Limitations
 
-- 不自动发布内容
-- 不操作账号、预算或权限
-- 不把内部素材与客户数据打进公开包
+- The current repository cannot perform content production, task routing, publishing, or external-platform writes.
+- Deprecation documentation does not validate the former package's independent user value.
+- A future implementation must prove a concrete output, independent inputs and outputs, a minimal path, and replayable evidence before publication can be reconsidered.
 
-## Version, license, and provenance
+## License
 
-- Version: `v0.1.0-alpha.1`.
-- License: [`Apache-2.0`](LICENSE), explicitly selected by the owner.
-- Provenance: a public-light rewrite of an internally developed Dalin AI Works capability. Private paths, credentials, customer data, and internal control planes are excluded.
-- Status: `PUBLICATION_AUTHORIZED_PENDING_REMOTE_VERIFICATION`.
+Existing repository materials remain available under [Apache-2.0](LICENSE). Maintained by Dalin AI Works.
 
-[中文主入口](README.md) · [English docs](docs/en/README.md) · [License record](LICENSE-DECISION.md)
+[English deprecation documentation](docs/en/README.md) · [License record](LICENSE-DECISION.md)

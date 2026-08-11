@@ -1,9 +1,8 @@
 # Limitations
 
-- 不自动发布内容
-- 不操作账号、预算或权限
-- 不把内部素材与客户数据打进公开包
-- No GitHub Release or Feishu page is provided or claimed.
-- A fixed source Tag does not authorize external actions performed by the Skill.
-
 [中文主入口](../../README.md) · [English docs](README.md)
+
+- No current Skill body, installation path, invocation, or content-production result.
+- Historical source does not prove independent user value.
+- No GitHub Release is provided.
+- Publication can be reconsidered only after a new implementation passes the independent-value and evidence gates.
